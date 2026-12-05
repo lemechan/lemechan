@@ -20,4 +20,4 @@ lemechan@kali:~$ cat status.txt
 M1 Architecture des systèmes @ Hénallux | cherche un stage pentest (fév. → mai 2028)
 ```
 
-🦀 [chum-bucket-ctf](https://github.com/lemechan/chum-bucket-ctf) — CTF insecure by design, de la recon web à la privesc
+🦀 [chum-bucket-ctf](https://github.com/lemechan/chum-bucket-ctf) - CTF insecure by design, de la recon web à la privesc
