@@ -1,3 +1,4 @@
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=20C20E&center=true&vCenter=true&lines=lemechan;Offensive+security;Break+it+before+they+do" /></p>
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=20C20E&center=true&vCenter=true&lines=lemechan;Offensive+security;Break+it+before+they+do)
 
 ```console
