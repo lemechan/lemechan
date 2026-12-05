@@ -1,6 +1,6 @@
-1  ![Typing SVG](https://readme-typing-svg...)
-2 
-3  ```console
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=20C20E&center=true&vCenter=true&lines=lemechan;S%C3%A9curit%C3%A9+offensive;Je+suis+le+m%C3%A9chant+%F0%9F%A6%B9)
+
+```console
 lemechan@kali:~$ whoami
 Harry De Winter // sécurité offensive
 
