@@ -1,4 +1,4 @@
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=20C20E&center=true&vCenter=true&lines=lemechan;Securite+offensive;Pentest+%C2%B7+OSINT+%C2%B7+Forensic)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&color=20C20E&center=true&vCenter=true&lines=lemechan;Offensive+security;Break+it+before+they+do)
 
 ```console
 lemechan@kali:~$ whoami
